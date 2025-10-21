@@ -14,7 +14,7 @@ declarative_base
 # -------------------------------
 # Configuring Database
 # -------------------------------
-DATABASE_URL = "postgresql://postgres:password@localhost:5432/postgres"
+DATABASE_URL = "postgresql://postgres:Fall2025@localhost:5432/postgres"
 
 engine = create_engine(DATABASE_URL)
 SessionLocal = sessionmaker(autocommit=False, autoflush=False,
